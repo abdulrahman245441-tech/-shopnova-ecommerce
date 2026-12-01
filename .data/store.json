@@ -1,0 +1,1388 @@
+{
+  "config": {
+    "brandName": "ShopNova",
+    "tagline": "Modern essentials across apparel, clean beauty, accessories, and precision technology.",
+    "supportEmail": "concierge@shopnova.demo",
+    "supportPhone": "+1 (415) 555-0194",
+    "whatsappNumber": "14155550194",
+    "freeShippingThreshold": 120,
+    "flatShippingFee": 12,
+    "accentHex": "#6D28D9",
+    "announcementText": "Complimentary shipping on orders over $120 · Use code NOVA15 for 15% off · Demo Storefront",
+    "supabaseConfigured": false,
+    "storageMode": "demo_local_server"
+  },
+  "categories": [
+    {
+      "id": "cat-clothing",
+      "name": "Clothing",
+      "slug": "clothing",
+      "description": "Tailored outerwear, organic shirting, and heavyweight merino essentials.",
+      "imageUrl": "/src/assets/images/cat_clothing_studio_1796131965367.jpg"
+    },
+    {
+      "id": "cat-cosmetics",
+      "name": "Cosmetics",
+      "slug": "cosmetics",
+      "description": "Clean botanical serums, barrier-repair skincare, and velvet-matte tints.",
+      "imageUrl": "/src/assets/images/cat_cosmetics_studio_1796131966340.jpg"
+    },
+    {
+      "id": "cat-accessories",
+      "name": "Accessories",
+      "slug": "accessories",
+      "description": "Titanium chronographs, full-grain leather goods, and polarized eyewear.",
+      "imageUrl": "/src/assets/images/cat_accessories_studio_1796131966354.jpg"
+    },
+    {
+      "id": "cat-electronics",
+      "name": "Electronics",
+      "slug": "electronics",
+      "description": "Studio ANC audio, flagship mobile hardware, and precision workspace tools.",
+      "imageUrl": "/src/assets/images/cat_electronics_studio_1796131966569.jpg"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-cl-01",
+      "categoryId": "cat-clothing",
+      "categorySlug": "clothing",
+      "categoryName": "Clothing",
+      "name": "Atelier Tailored Wool Overcoat",
+      "slug": "atelier-tailored-wool-overcoat",
+      "brand": "Nordic Loom",
+      "description": "Double-faced Italian virgin wool overcoat with a clean notch lapel, horn buttons, and a relaxed architectural drape suited for crisp city mornings.",
+      "highlights": [
+        "100% Virgin Wool (520gsm)",
+        "Bemberg cupro half-lining",
+        "Internal passport pocket"
+      ],
+      "price": 340,
+      "discountPercent": 15,
+      "stock": 18,
+      "rating": 4.9,
+      "reviewCount": 42,
+      "images": [
+        "/src/assets/images/cat_clothing_studio_1796131965367.jpg"
+      ],
+      "visualType": "coat",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Obsidian Charcoal",
+          "hex": "#23232B"
+        },
+        {
+          "name": "Royal Plum",
+          "hex": "#4C1D95"
+        },
+        {
+          "name": "Oatmeal",
+          "hex": "#D6CFC4"
+        }
+      ],
+      "isTrending": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "createdAt": "2026-10-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-cl-02",
+      "categoryId": "cat-clothing",
+      "categorySlug": "clothing",
+      "categoryName": "Clothing",
+      "name": "Organic Poplin Oxford Shirt",
+      "slug": "organic-poplin-oxford-shirt",
+      "brand": "Nordic Loom",
+      "description": "Crisp single-needle tailored button-down crafted from GOTS-certified long-staple organic cotton with natural mother-of-pearl buttons.",
+      "highlights": [
+        "100% Organic Long-Staple Cotton",
+        "Pre-washed zero-shrink finish",
+        "Relaxed box pleat back"
+      ],
+      "price": 98,
+      "discountPercent": 0,
+      "stock": 34,
+      "rating": 4.7,
+      "reviewCount": 29,
+      "images": [
+        "/src/assets/images/cat_clothing_studio_1796131965367.jpg"
+      ],
+      "visualType": "shirt",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Alabaster White",
+          "hex": "#F4F4F6"
+        },
+        {
+          "name": "Lavender Mist",
+          "hex": "#DDD6FE"
+        },
+        {
+          "name": "Ink Navy",
+          "hex": "#1E293B"
+        }
+      ],
+      "isTrending": false,
+      "isBestSeller": true,
+      "isNewArrival": true,
+      "isDemo": true,
+      "createdAt": "2026-11-04T10:00:00.000Z"
+    },
+    {
+      "id": "prod-cl-03",
+      "categoryId": "cat-clothing",
+      "categorySlug": "clothing",
+      "categoryName": "Clothing",
+      "name": "Heavyweight Merino Crewneck Knit",
+      "slug": "heavyweight-merino-crewneck-knit",
+      "brand": "Knit & Form",
+      "description": "Five-gauge extra-fine Australian merino wool sweater engineered for breathable warmth without bulk, featuring linked saddle shoulders.",
+      "highlights": [
+        "19.5-micron Extra-Fine Merino",
+        "Double-ribbed collar & cuffs",
+        "Naturally odor resistant"
+      ],
+      "price": 165,
+      "discountPercent": 10,
+      "stock": 22,
+      "rating": 4.8,
+      "reviewCount": 51,
+      "images": [],
+      "visualType": "knit",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Deep Violet",
+          "hex": "#5B21B6"
+        },
+        {
+          "name": "Slate Gray",
+          "hex": "#4B5563"
+        },
+        {
+          "name": "Bone",
+          "hex": "#E8E4DC"
+        }
+      ],
+      "isTrending": true,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isDemo": true,
+      "createdAt": "2026-11-12T10:00:00.000Z"
+    },
+    {
+      "id": "prod-cl-04",
+      "categoryId": "cat-clothing",
+      "categorySlug": "clothing",
+      "categoryName": "Clothing",
+      "name": "Japanese Selvedge Chore Jacket",
+      "slug": "japanese-selvedge-chore-jacket",
+      "brand": "Kuro Atelier",
+      "description": "Unwashed 13oz Okayama shuttle-loom denim chore jacket with reinforced bar-tack utility pockets and brushed gunmetal hardware.",
+      "highlights": [
+        "13oz Okayama Selvedge Denim",
+        "Three exterior patch pockets",
+        "Custom gunmetal rivets"
+      ],
+      "price": 215,
+      "discountPercent": 0,
+      "stock": 14,
+      "rating": 4.8,
+      "reviewCount": 19,
+      "images": [],
+      "visualType": "jacket",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Raw Indigo",
+          "hex": "#1E243B"
+        },
+        {
+          "name": "Washed Graphite",
+          "hex": "#374151"
+        }
+      ],
+      "isTrending": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isDemo": true,
+      "createdAt": "2026-11-18T10:00:00.000Z"
+    },
+    {
+      "id": "prod-cl-05",
+      "categoryId": "cat-clothing",
+      "categorySlug": "clothing",
+      "categoryName": "Clothing",
+      "name": "Mulberry Silk Atelier Blouse",
+      "slug": "mulberry-silk-atelier-blouse",
+      "brand": "Sora Studio",
+      "description": "Fluid 22-momme mulberry silk crepe de chine blouse designed with concealed placket tailoring and French interior seams.",
+      "highlights": [
+        "100% 22-Momme Mulberry Silk",
+        "Concealed pearl button front",
+        "Fluid day-to-evening drape"
+      ],
+      "price": 185,
+      "discountPercent": 20,
+      "stock": 11,
+      "rating": 4.9,
+      "reviewCount": 36,
+      "images": [],
+      "visualType": "blouse",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        {
+          "name": "Amethyst Dusk",
+          "hex": "#6D28D9"
+        },
+        {
+          "name": "Pearl Ivory",
+          "hex": "#F3EFEA"
+        },
+        {
+          "name": "Noir",
+          "hex": "#18181B"
+        }
+      ],
+      "isTrending": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "createdAt": "2026-10-08T10:00:00.000Z"
+    },
+    {
+      "id": "prod-cl-06",
+      "categoryId": "cat-clothing",
+      "categorySlug": "clothing",
+      "categoryName": "Clothing",
+      "name": "Belgian Flax Relaxed Resort Shirt",
+      "slug": "belgian-flax-relaxed-resort-shirt",
+      "brand": "Sora Studio",
+      "description": "Enzyme-washed Belgian linen camp-collar shirt woven for effortless airflow and crisp textured structure in warm climates.",
+      "highlights": [
+        "100% European Flax Linen",
+        "Breathable open camp collar",
+        "Side hem gussets"
+      ],
+      "price": 110,
+      "discountPercent": 0,
+      "stock": 0,
+      "rating": 4.5,
+      "reviewCount": 16,
+      "images": [],
+      "visualType": "shirt",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Sandstone",
+          "hex": "#D6C7B2"
+        },
+        {
+          "name": "Charcoal",
+          "hex": "#27272A"
+        }
+      ],
+      "isTrending": false,
+      "isBestSeller": false,
+      "isNewArrival": false,
+      "isDemo": true,
+      "createdAt": "2026-09-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-co-01",
+      "categoryId": "cat-cosmetics",
+      "categorySlug": "cosmetics",
+      "categoryName": "Cosmetics",
+      "name": "Aether Luminosity Vitamin C Serum",
+      "slug": "aether-luminosity-vitamin-c-serum",
+      "brand": "Aether Botanicals",
+      "description": "Stabilized 15% L-ascorbic acid paired with ferulic acid and alpine rose extract in UV-protective amber glass to visibly brighten uneven tone.",
+      "highlights": [
+        "15% Stabilized Vitamin C + Ferulic",
+        "Fragrance-free & dermatologist tested",
+        "30ml / 1.0 fl oz"
+      ],
+      "price": 78,
+      "discountPercent": 15,
+      "stock": 46,
+      "rating": 4.9,
+      "reviewCount": 118,
+      "images": [
+        "/src/assets/images/cat_cosmetics_studio_1796131966340.jpg"
+      ],
+      "visualType": "serum",
+      "sizes": [
+        "30ml",
+        "50ml"
+      ],
+      "colors": [
+        {
+          "name": "Amber Glass",
+          "hex": "#B45309"
+        }
+      ],
+      "isTrending": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "createdAt": "2026-10-01T10:00:00.000Z"
+    },
+    {
+      "id": "prod-co-02",
+      "categoryId": "cat-cosmetics",
+      "categorySlug": "cosmetics",
+      "categoryName": "Cosmetics",
+      "name": "Ceramide Barrier Cloud Moisturizer",
+      "slug": "ceramide-barrier-cloud-moisturizer",
+      "brand": "Aether Botanicals",
+      "description": "Whipped bio-identical ceramide and squalane emulsion housed in a refillable matte ceramic jar for 48-hour hydration without heaviness.",
+      "highlights": [
+        "5-Ceramide Lipid Complex",
+        "Refillable stoneware vessel",
+        "50ml / 1.7 fl oz"
+      ],
+      "price": 64,
+      "discountPercent": 0,
+      "stock": 39,
+      "rating": 4.8,
+      "reviewCount": 84,
+      "images": [
+        "/src/assets/images/cat_cosmetics_studio_1796131966340.jpg"
+      ],
+      "visualType": "cream",
+      "sizes": [
+        "50ml",
+        "75ml Refill"
+      ],
+      "colors": [
+        {
+          "name": "Matte Ceramic",
+          "hex": "#E7E5E0"
+        }
+      ],
+      "isTrending": true,
+      "isBestSeller": true,
+      "isNewArrival": true,
+      "isDemo": true,
+      "createdAt": "2026-11-10T10:00:00.000Z"
+    },
+    {
+      "id": "prod-co-03",
+      "categoryId": "cat-cosmetics",
+      "categorySlug": "cosmetics",
+      "categoryName": "Cosmetics",
+      "name": "Amino Acid Silk Gel Cleanser",
+      "slug": "amino-acid-silk-gel-cleanser",
+      "brand": "Vespera Skin",
+      "description": "pH-balanced 5.5 daily facial cleanser powered by oat amino acids and centella asiatica to lift SPF and impurities while keeping skin calm.",
+      "highlights": [
+        "pH 5.5 Non-Stripping Formula",
+        "Centella & Oat Amino Acids",
+        "150ml / 5.0 fl oz"
+      ],
+      "price": 42,
+      "discountPercent": 10,
+      "stock": 52,
+      "rating": 4.7,
+      "reviewCount": 63,
+      "images": [],
+      "visualType": "cleanser",
+      "sizes": [
+        "150ml"
+      ],
+      "colors": [
+        {
+          "name": "Frosted Glass",
+          "hex": "#D8D8E2"
+        }
+      ],
+      "isTrending": false,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "createdAt": "2026-10-18T10:00:00.000Z"
+    },
+    {
+      "id": "prod-co-04",
+      "categoryId": "cat-cosmetics",
+      "categorySlug": "cosmetics",
+      "categoryName": "Cosmetics",
+      "name": "Tri-Peptide Overnight Eye Balm",
+      "slug": "tri-peptide-overnight-eye-balm",
+      "brand": "Vespera Skin",
+      "description": "Concentrated caffeine, niacinamide, and biomimetic peptide eye concentrate that visibly depuffs and smooths fine orbital lines.",
+      "highlights": [
+        "Tri-Peptide + 2% Caffeine",
+        "Cooling ceramic applicator",
+        "15ml / 0.5 fl oz"
+      ],
+      "price": 56,
+      "discountPercent": 0,
+      "stock": 27,
+      "rating": 4.6,
+      "reviewCount": 31,
+      "images": [],
+      "visualType": "balm",
+      "sizes": [
+        "15ml"
+      ],
+      "colors": [
+        {
+          "name": "Violet Pearl",
+          "hex": "#7C3AED"
+        }
+      ],
+      "isTrending": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isDemo": true,
+      "createdAt": "2026-11-20T10:00:00.000Z"
+    },
+    {
+      "id": "prod-co-05",
+      "categoryId": "cat-cosmetics",
+      "categorySlug": "cosmetics",
+      "categoryName": "Cosmetics",
+      "name": "Sheer Mineral Daily Fluid SPF 50",
+      "slug": "sheer-mineral-daily-fluid-spf-50",
+      "brand": "Aether Botanicals",
+      "description": "Weightless non-nano zinc oxide broad-spectrum sunscreen fluid that dries down completely invisible across all skin undertones.",
+      "highlights": [
+        "Broad-Spectrum UVA/UVB SPF 50",
+        "Zero white cast finish",
+        "50ml / 1.7 fl oz"
+      ],
+      "price": 48,
+      "discountPercent": 0,
+      "stock": 61,
+      "rating": 4.9,
+      "reviewCount": 95,
+      "images": [],
+      "visualType": "spf",
+      "sizes": [
+        "50ml"
+      ],
+      "colors": [
+        {
+          "name": "Sheer Neutral",
+          "hex": "#F3ECE2"
+        }
+      ],
+      "isTrending": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "createdAt": "2026-09-28T10:00:00.000Z"
+    },
+    {
+      "id": "prod-co-06",
+      "categoryId": "cat-cosmetics",
+      "categorySlug": "cosmetics",
+      "categoryName": "Cosmetics",
+      "name": "Velvet Matte Lip & Cheek Tint",
+      "slug": "velvet-matte-lip-cheek-tint",
+      "brand": "Vespera Skin",
+      "description": "Buildable botanical-wax tint enriched with rosehip seed oil for soft-focus matte color on both lips and cheeks.",
+      "highlights": [
+        "Clean botanical pigments",
+        "Infused with rosehip & shea",
+        "Cruelty-free & vegan"
+      ],
+      "price": 34,
+      "discountPercent": 15,
+      "stock": 44,
+      "rating": 4.7,
+      "reviewCount": 47,
+      "images": [],
+      "visualType": "tint",
+      "sizes": [
+        "Standard 6g"
+      ],
+      "colors": [
+        {
+          "name": "Velvet Plum",
+          "hex": "#6D28D9"
+        },
+        {
+          "name": "Rosewood",
+          "hex": "#9F4A54"
+        },
+        {
+          "name": "Terracotta",
+          "hex": "#B4533C"
+        }
+      ],
+      "isTrending": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isDemo": true,
+      "createdAt": "2026-11-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-ac-01",
+      "categoryId": "cat-accessories",
+      "categorySlug": "accessories",
+      "categoryName": "Accessories",
+      "name": "Chrono Ti-01 Titanium Watch",
+      "slug": "chrono-ti-01-titanium-watch",
+      "brand": "Horologik",
+      "description": "Grade-5 brushed titanium field chronograph featuring sapphire anti-reflective crystal, Swiss quartz movement, and quick-release Italian calfskin strap.",
+      "highlights": [
+        "40mm Grade-5 Titanium Case",
+        "Domed Sapphire Crystal",
+        "10 ATM Water Resistance"
+      ],
+      "price": 380,
+      "discountPercent": 10,
+      "stock": 12,
+      "rating": 4.9,
+      "reviewCount": 68,
+      "images": [
+        "/src/assets/images/cat_accessories_studio_1796131966354.jpg"
+      ],
+      "visualType": "watch",
+      "sizes": [
+        "40mm Case"
+      ],
+      "colors": [
+        {
+          "name": "Slate Titanium",
+          "hex": "#52525B"
+        },
+        {
+          "name": "Midnight Black",
+          "hex": "#18181B"
+        }
+      ],
+      "isTrending": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "createdAt": "2026-10-12T10:00:00.000Z"
+    },
+    {
+      "id": "prod-ac-02",
+      "categoryId": "cat-accessories",
+      "categorySlug": "accessories",
+      "categoryName": "Accessories",
+      "name": "Structured Calfskin Crossbody Bag",
+      "slug": "structured-calfskin-crossbody-bag",
+      "brand": "Valen Goods",
+      "description": "Architectural rectangular crossbody handcrafted from pebbled full-grain Italian leather with suede micro-lining and brushed palladium clasp.",
+      "highlights": [
+        "Full-Grain Italian Calfskin",
+        "Detachable adjustable strap",
+        "Fits phone, wallet & keys"
+      ],
+      "price": 265,
+      "discountPercent": 0,
+      "stock": 16,
+      "rating": 4.8,
+      "reviewCount": 44,
+      "images": [
+        "/src/assets/images/cat_accessories_studio_1796131966354.jpg"
+      ],
+      "visualType": "bag",
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        {
+          "name": "Obsidian Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Deep Aubergine",
+          "hex": "#4C1D95"
+        },
+        {
+          "name": "Warm Taupe",
+          "hex": "#8C7D70"
+        }
+      ],
+      "isTrending": true,
+      "isBestSeller": true,
+      "isNewArrival": true,
+      "isDemo": true,
+      "createdAt": "2026-11-08T10:00:00.000Z"
+    },
+    {
+      "id": "prod-ac-03",
+      "categoryId": "cat-accessories",
+      "categorySlug": "accessories",
+      "categoryName": "Accessories",
+      "name": "Mazzucchelli Acetate Sunglasses",
+      "slug": "mazzucchelli-acetate-sunglasses",
+      "brand": "Valen Goods",
+      "description": "Hand-polished plant-based acetate frames fitted with Carl Zeiss polarized nylon lenses offering 100% UVA/UVB clarity.",
+      "highlights": [
+        "Carl Zeiss Polarized Lenses",
+        "5-barrel German hinges",
+        "Includes leather hard case"
+      ],
+      "price": 155,
+      "discountPercent": 15,
+      "stock": 28,
+      "rating": 4.7,
+      "reviewCount": 33,
+      "images": [
+        "/src/assets/images/cat_accessories_studio_1796131966354.jpg"
+      ],
+      "visualType": "sunglasses",
+      "sizes": [
+        "Standard Fit"
+      ],
+      "colors": [
+        {
+          "name": "Smoked Tortoise",
+          "hex": "#3F2E21"
+        },
+        {
+          "name": "Jet Black",
+          "hex": "#111115"
+        }
+      ],
+      "isTrending": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isDemo": true,
+      "createdAt": "2026-11-16T10:00:00.000Z"
+    },
+    {
+      "id": "prod-ac-04",
+      "categoryId": "cat-accessories",
+      "categorySlug": "accessories",
+      "categoryName": "Accessories",
+      "name": "Hand-Rolled Silk Twill Scarf",
+      "slug": "hand-rolled-silk-twill-scarf",
+      "brand": "Sora Studio",
+      "description": "Square 70cm silk twill neckerchief printed in Como with minimalist geometric tonal borders and hand-rolled edges.",
+      "highlights": [
+        "100% Como Silk Twill",
+        "70cm × 70cm square",
+        "Hand-rolled hem"
+      ],
+      "price": 95,
+      "discountPercent": 0,
+      "stock": 21,
+      "rating": 4.8,
+      "reviewCount": 22,
+      "images": [],
+      "visualType": "scarf",
+      "sizes": [
+        "70cm"
+      ],
+      "colors": [
+        {
+          "name": "Violet Geometry",
+          "hex": "#6D28D9"
+        },
+        {
+          "name": "Graphite Cream",
+          "hex": "#3F3F46"
+        }
+      ],
+      "isTrending": false,
+      "isBestSeller": false,
+      "isNewArrival": false,
+      "isDemo": true,
+      "createdAt": "2026-10-21T10:00:00.000Z"
+    },
+    {
+      "id": "prod-ac-05",
+      "categoryId": "cat-accessories",
+      "categorySlug": "accessories",
+      "categoryName": "Accessories",
+      "name": "Brushed Steel Bridle Leather Belt",
+      "slug": "brushed-steel-bridle-leather-belt",
+      "brand": "Valen Goods",
+      "description": "Vegetable-tanned 32mm English bridle leather dress belt finished with a solid milled stainless steel pin buckle.",
+      "highlights": [
+        "Vegetable-tanned bridle leather",
+        "32mm versatile width",
+        "Solid milled steel buckle"
+      ],
+      "price": 88,
+      "discountPercent": 0,
+      "stock": 31,
+      "rating": 4.6,
+      "reviewCount": 27,
+      "images": [],
+      "visualType": "belt",
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36"
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Espresso",
+          "hex": "#452C1E"
+        }
+      ],
+      "isTrending": false,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "createdAt": "2026-09-14T10:00:00.000Z"
+    },
+    {
+      "id": "prod-ac-06",
+      "categoryId": "cat-accessories",
+      "categorySlug": "accessories",
+      "categoryName": "Accessories",
+      "name": "Cordura & Leather Weekender Bag",
+      "slug": "cordura-leather-weekender-bag",
+      "brand": "Horologik",
+      "description": "Cabin-compliant 38L travel duffle combining water-repellent ballistic nylon, padded 16\" laptop sleeve, and full-grain leather handles.",
+      "highlights": [
+        "38L Carry-On Dimensions",
+        "Padded 16\" laptop compartment",
+        "Trolley pass-through sleeve"
+      ],
+      "price": 245,
+      "discountPercent": 20,
+      "stock": 9,
+      "rating": 4.9,
+      "reviewCount": 41,
+      "images": [],
+      "visualType": "duffle",
+      "sizes": [
+        "38L Cabin"
+      ],
+      "colors": [
+        {
+          "name": "Carbon Black",
+          "hex": "#1F1F26"
+        },
+        {
+          "name": "Slate Plum",
+          "hex": "#4338CA"
+        }
+      ],
+      "isTrending": true,
+      "isBestSeller": false,
+      "isNewArrival": false,
+      "isDemo": true,
+      "createdAt": "2026-10-27T10:00:00.000Z"
+    },
+    {
+      "id": "prod-el-01",
+      "categoryId": "cat-electronics",
+      "categorySlug": "electronics",
+      "categoryName": "Electronics",
+      "name": "Studio ANC Wireless Headphones",
+      "slug": "studio-anc-wireless-headphones",
+      "brand": "Klangwerk",
+      "description": "40mm beryllium-coated dynamic drivers with hybrid adaptive active noise cancellation, 45-hour battery life, and lambskin memory ear cushions.",
+      "highlights": [
+        "Hybrid Adaptive ANC (-42dB)",
+        "45-hour USB-C battery",
+        "Multipoint Bluetooth 5.4"
+      ],
+      "price": 299,
+      "discountPercent": 15,
+      "stock": 24,
+      "rating": 4.9,
+      "reviewCount": 142,
+      "images": [
+        "/src/assets/images/cat_electronics_studio_1796131966569.jpg"
+      ],
+      "visualType": "headphones",
+      "sizes": [
+        "One Size"
+      ],
+      "colors": [
+        {
+          "name": "Matte Obsidian",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Titanium Silver",
+          "hex": "#A1A1AA"
+        },
+        {
+          "name": "Deep Amethyst",
+          "hex": "#5B21B6"
+        }
+      ],
+      "isTrending": true,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "createdAt": "2026-10-05T10:00:00.000Z"
+    },
+    {
+      "id": "prod-el-02",
+      "categoryId": "cat-electronics",
+      "categorySlug": "electronics",
+      "categoryName": "Electronics",
+      "name": "NovaPhone X1 Pro Smartphone",
+      "slug": "novaphone-x1-pro-smartphone",
+      "brand": "NovaTech",
+      "description": "6.3-inch 120Hz LTPO OLED flagship smartphone milled from bead-blasted anodized aluminum with a 50MP triple-lens optical camera array.",
+      "highlights": [
+        "256GB / 512GB NVMe Storage",
+        "6.3\" 120Hz LTPO OLED Display",
+        "IP68 + Qi2 Magnetic Charging"
+      ],
+      "price": 899,
+      "discountPercent": 0,
+      "stock": 15,
+      "rating": 4.8,
+      "reviewCount": 77,
+      "images": [
+        "/src/assets/images/cat_electronics_studio_1796131966569.jpg"
+      ],
+      "visualType": "phone",
+      "sizes": [
+        "256GB",
+        "512GB"
+      ],
+      "colors": [
+        {
+          "name": "Space Slate",
+          "hex": "#27272A"
+        },
+        {
+          "name": "Violet Titanium",
+          "hex": "#6D28D9"
+        },
+        {
+          "name": "Natural Aluminum",
+          "hex": "#D4D4D8"
+        }
+      ],
+      "isTrending": true,
+      "isBestSeller": true,
+      "isNewArrival": true,
+      "isDemo": true,
+      "createdAt": "2026-11-19T10:00:00.000Z"
+    },
+    {
+      "id": "prod-el-03",
+      "categoryId": "cat-electronics",
+      "categorySlug": "electronics",
+      "categoryName": "Electronics",
+      "name": "Qi2 Magnetic Desk Charging Pad",
+      "slug": "qi2-magnetic-desk-charging-pad",
+      "brand": "NovaTech",
+      "description": "Weighted machined-aluminum 15W Qi2 magnetic wireless charger with braided 2m USB-C cable and subtle matte silicone grip ring.",
+      "highlights": [
+        "15W Certified Qi2 Fast Charge",
+        "Weighted CNC aluminum base",
+        "2m braided USB-C cable"
+      ],
+      "price": 59,
+      "discountPercent": 10,
+      "stock": 48,
+      "rating": 4.7,
+      "reviewCount": 54,
+      "images": [
+        "/src/assets/images/cat_electronics_studio_1796131966569.jpg"
+      ],
+      "visualType": "charger",
+      "sizes": [
+        "15W Qi2"
+      ],
+      "colors": [
+        {
+          "name": "Graphite",
+          "hex": "#3F3F46"
+        },
+        {
+          "name": "Silver",
+          "hex": "#D4D4D8"
+        }
+      ],
+      "isTrending": false,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "createdAt": "2026-10-14T10:00:00.000Z"
+    },
+    {
+      "id": "prod-el-04",
+      "categoryId": "cat-electronics",
+      "categorySlug": "electronics",
+      "categoryName": "Electronics",
+      "name": "Tactile 75% Aluminum Keyboard",
+      "slug": "tactile-75-aluminum-keyboard",
+      "brand": "Klangwerk",
+      "description": "Gasket-mounted wireless 75% mechanical keyboard machined from 6063 aluminum with hot-swappable tactile switches and PBT dye-sub keycaps.",
+      "highlights": [
+        "CNC 6063 Aluminum Chassis",
+        "Hot-swappable silent tactile switches",
+        "Tri-mode USB-C / 2.4GHz / BT"
+      ],
+      "price": 189,
+      "discountPercent": 0,
+      "stock": 19,
+      "rating": 4.9,
+      "reviewCount": 62,
+      "images": [],
+      "visualType": "keyboard",
+      "sizes": [
+        "75% ANSI"
+      ],
+      "colors": [
+        {
+          "name": "Anodized Charcoal",
+          "hex": "#27272A"
+        },
+        {
+          "name": "E-White & Violet",
+          "hex": "#6D28D9"
+        }
+      ],
+      "isTrending": true,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isDemo": true,
+      "createdAt": "2026-11-21T10:00:00.000Z"
+    },
+    {
+      "id": "prod-el-05",
+      "categoryId": "cat-electronics",
+      "categorySlug": "electronics",
+      "categoryName": "Electronics",
+      "name": "PulseTrack AMOLED Smart Band",
+      "slug": "pulsetrack-amoled-smart-band",
+      "brand": "NovaTech",
+      "description": "Ultra-slim 14-day battery wellness tracker featuring dual-band GPS, continuous HRV sleep staging, and sapphire glass lens.",
+      "highlights": [
+        "14-Day Battery Life",
+        "Dual-Band GPS + HRV",
+        "5 ATM Swimproof"
+      ],
+      "price": 149,
+      "discountPercent": 20,
+      "stock": 33,
+      "rating": 4.6,
+      "reviewCount": 39,
+      "images": [],
+      "visualType": "watchband",
+      "sizes": [
+        "S/M",
+        "M/L"
+      ],
+      "colors": [
+        {
+          "name": "Midnight",
+          "hex": "#18181B"
+        },
+        {
+          "name": "Iris Purple",
+          "hex": "#7C3AED"
+        }
+      ],
+      "isTrending": false,
+      "isBestSeller": false,
+      "isNewArrival": true,
+      "isDemo": true,
+      "createdAt": "2026-11-05T10:00:00.000Z"
+    },
+    {
+      "id": "prod-el-06",
+      "categoryId": "cat-electronics",
+      "categorySlug": "electronics",
+      "categoryName": "Electronics",
+      "name": "Monolith 360° Spatial Speaker",
+      "slug": "monolith-360-spatial-speaker",
+      "brand": "Klangwerk",
+      "description": "Acoustic fabric-wrapped Wi-Fi and AirPlay 2 tabletop speaker calibrated with room-sensing DSP and a dedicated downward neodymium woofer.",
+      "highlights": [
+        "360° Room-Calibrated DSP",
+        "AirPlay 2, Tidal & Bluetooth",
+        "Acoustic Kvadrat weave"
+      ],
+      "price": 279,
+      "discountPercent": 0,
+      "stock": 14,
+      "rating": 4.8,
+      "reviewCount": 45,
+      "images": [],
+      "visualType": "speaker",
+      "sizes": [
+        "Standard"
+      ],
+      "colors": [
+        {
+          "name": "Charcoal Weave",
+          "hex": "#27272A"
+        },
+        {
+          "name": "Warm Stone",
+          "hex": "#D6D3CD"
+        }
+      ],
+      "isTrending": false,
+      "isBestSeller": true,
+      "isNewArrival": false,
+      "isDemo": true,
+      "createdAt": "2026-10-09T10:00:00.000Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-01",
+      "productId": "prod-cl-01",
+      "authorName": "Claire Beaumont",
+      "rating": 5,
+      "title": "Impeccable drape and warmth",
+      "comment": "The virgin wool weight feels substantial without being stiff. Tailored cleanly through the shoulders.",
+      "verifiedPurchase": true,
+      "isDemo": true,
+      "createdAt": "2026-11-12T14:20:00.000Z"
+    },
+    {
+      "id": "rev-02",
+      "productId": "prod-co-01",
+      "authorName": "Hannah Park",
+      "rating": 5,
+      "title": "Noticeable glow within two weeks",
+      "comment": "Absorbs immediately under SPF with zero stickiness. Love the UV amber dropper packaging.",
+      "verifiedPurchase": true,
+      "isDemo": true,
+      "createdAt": "2026-11-15T09:15:00.000Z"
+    },
+    {
+      "id": "rev-03",
+      "productId": "prod-el-01",
+      "authorName": "Marcus Vance",
+      "rating": 5,
+      "title": "Neutral soundstage and quiet flights",
+      "comment": "ANC handles cabin drone effortlessly and multipoint switching between laptop and phone is instant.",
+      "verifiedPurchase": true,
+      "isDemo": true,
+      "createdAt": "2026-11-18T17:40:00.000Z"
+    },
+    {
+      "id": "rev-04",
+      "productId": "prod-ac-01",
+      "authorName": "David Lindqvist",
+      "rating": 5,
+      "title": "Featherlight titanium finish",
+      "comment": "At 40mm it wears comfortably all day. The brushed bezel and sapphire crystal look far above its price.",
+      "verifiedPurchase": true,
+      "isDemo": true,
+      "createdAt": "2026-11-20T11:05:00.000Z"
+    },
+    {
+      "id": "rev-05",
+      "productId": "prod-ac-02",
+      "authorName": "Sofia Alvarez",
+      "rating": 5,
+      "title": "Structured leather that holds its shape",
+      "comment": "Holds my phone, sunglasses, and cardholder with room to spare. The Deep Aubergine tone is gorgeous.",
+      "verifiedPurchase": true,
+      "isDemo": true,
+      "createdAt": "2026-11-22T16:12:00.000Z"
+    },
+    {
+      "id": "rev-06",
+      "productId": "prod-co-02",
+      "authorName": "Nadia Patel",
+      "rating": 5,
+      "title": "Saved my winter skin barrier",
+      "comment": "Rich enough for cold evenings yet breathable under makeup. Refillable ceramic jar is a great touch.",
+      "verifiedPurchase": true,
+      "isDemo": true,
+      "createdAt": "2026-11-24T08:45:00.000Z"
+    }
+  ],
+  "coupons": [
+    {
+      "code": "NOVA15",
+      "discountType": "percent",
+      "discountValue": 15,
+      "minOrderAmount": 60,
+      "description": "15% off orders over $60",
+      "active": true
+    },
+    {
+      "code": "WELCOME10",
+      "discountType": "fixed",
+      "discountValue": 10,
+      "minOrderAmount": 35,
+      "description": "$10 off orders over $35",
+      "active": true
+    },
+    {
+      "code": "FREESHIP",
+      "discountType": "free_shipping",
+      "discountValue": 0,
+      "minOrderAmount": 0,
+      "description": "Complimentary standard shipping",
+      "active": true
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-demo-1",
+      "email": "claire.demo@shopnova.example",
+      "fullName": "Claire Beaumont",
+      "phone": "+1 415 555 0142",
+      "role": "customer",
+      "passwordHash": "cfa58ba72e52403a9da7fcc630d6e619:71ab13759197d26cbb94345ac8d488e4d3c8647b57354ff6c475d8b4423c19370b4a0933024be45022b9fe609496e3cd94dbc72bb93eea36d126d9fa81d870db",
+      "addresses": [
+        {
+          "id": "addr-cust-demo-1",
+          "label": "Home",
+          "fullName": "Claire Beaumont",
+          "phone": "+1 415 555 0142",
+          "streetAddress": "742 Evergreen Terrace, Apt 4B",
+          "city": "San Francisco",
+          "postalCode": "94107",
+          "isDefault": true
+        }
+      ],
+      "wishlistIds": [
+        "prod-cl-01",
+        "prod-co-01"
+      ],
+      "createdAt": "2026-10-01T12:00:00.000Z"
+    },
+    {
+      "id": "cust-demo-2",
+      "email": "marcus.demo@shopnova.example",
+      "fullName": "Marcus Vance",
+      "phone": "+1 212 555 0188",
+      "role": "customer",
+      "passwordHash": "3982b2aa4ff8b3054a35643a4efec6dd:f6567e7b8fc5bca3d34a06d398ec93782bfae1fdebf9ec68414552a6ef0820284514487e024418d5ac9c186611c70254e81ab47d83d5705ea7b3c5e5b761f30f",
+      "addresses": [
+        {
+          "id": "addr-cust-demo-2",
+          "label": "Home",
+          "fullName": "Marcus Vance",
+          "phone": "+1 212 555 0188",
+          "streetAddress": "118 Mercer Street, Floor 3",
+          "city": "New York",
+          "postalCode": "10012",
+          "isDefault": true
+        }
+      ],
+      "wishlistIds": [
+        "prod-cl-01",
+        "prod-co-01"
+      ],
+      "createdAt": "2026-10-01T12:00:00.000Z"
+    },
+    {
+      "id": "cust-demo-3",
+      "email": "sofia.demo@shopnova.example",
+      "fullName": "Sofia Alvarez",
+      "phone": "+1 305 555 0175",
+      "role": "customer",
+      "passwordHash": "d2f2b2a931f3c79e9959a9a4b54603e3:101b4e8aa048f4b3a2523e4426a74713da39df4042a5b88ab9007d55fdf6ead7922ffb85f73e689f2baa300af37cf4c17afac62da263244ffe5d617a9aa99743",
+      "addresses": [
+        {
+          "id": "addr-cust-demo-3",
+          "label": "Home",
+          "fullName": "Sofia Alvarez",
+          "phone": "+1 305 555 0175",
+          "streetAddress": "450 Brickell Avenue, Suite 904",
+          "city": "Miami",
+          "postalCode": "33131",
+          "isDefault": true
+        }
+      ],
+      "wishlistIds": [
+        "prod-cl-01",
+        "prod-co-01"
+      ],
+      "createdAt": "2026-10-01T12:00:00.000Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-demo-1001",
+      "orderNumber": "SN-1041",
+      "userId": "cust-demo-1",
+      "customerName": "Claire Beaumont",
+      "customerEmail": "claire.demo@shopnova.example",
+      "customerPhone": "+1 415 555 0142",
+      "deliveryAddress": "742 Evergreen Terrace, Apt 4B",
+      "city": "San Francisco",
+      "postalCode": "94107",
+      "items": [
+        {
+          "productId": "prod-cl-01",
+          "productName": "Atelier Tailored Wool Overcoat",
+          "brand": "Nordic Loom",
+          "unitPrice": 289,
+          "quantity": 1,
+          "selectedSize": "M",
+          "selectedColor": "Obsidian Charcoal",
+          "imageUrl": "/src/assets/images/cat_clothing_studio_1796131965367.jpg"
+        }
+      ],
+      "subtotal": 289,
+      "shippingFee": 0,
+      "discountAmount": 0,
+      "total": 289,
+      "paymentMethod": "cod",
+      "paymentStatus": "verified",
+      "status": "Delivered",
+      "isDemo": true,
+      "createdAt": "2026-10-22T14:15:00.000Z"
+    },
+    {
+      "id": "ord-demo-1002",
+      "orderNumber": "SN-1042",
+      "userId": "cust-demo-2",
+      "customerName": "Marcus Vance",
+      "customerEmail": "marcus.demo@shopnova.example",
+      "customerPhone": "+1 212 555 0188",
+      "deliveryAddress": "118 Mercer Street, Floor 3",
+      "city": "New York",
+      "postalCode": "10012",
+      "items": [
+        {
+          "productId": "prod-el-01",
+          "productName": "Studio ANC Wireless Headphones",
+          "brand": "Klangwerk",
+          "unitPrice": 254.15,
+          "quantity": 1,
+          "selectedColor": "Matte Obsidian",
+          "imageUrl": "/src/assets/images/cat_electronics_studio_1796131966569.jpg"
+        },
+        {
+          "productId": "prod-el-03",
+          "productName": "Qi2 Magnetic Desk Charging Pad",
+          "brand": "NovaTech",
+          "unitPrice": 53.1,
+          "quantity": 1,
+          "selectedColor": "Graphite",
+          "imageUrl": "/src/assets/images/cat_electronics_studio_1796131966569.jpg"
+        }
+      ],
+      "subtotal": 307.25,
+      "shippingFee": 0,
+      "discountAmount": 0,
+      "total": 307.25,
+      "paymentMethod": "bank_transfer",
+      "paymentStatus": "pending",
+      "status": "Shipped",
+      "isDemo": true,
+      "createdAt": "2026-11-18T11:30:00.000Z"
+    },
+    {
+      "id": "ord-demo-1003",
+      "orderNumber": "SN-1043",
+      "userId": "cust-demo-1",
+      "customerName": "Claire Beaumont",
+      "customerEmail": "claire.demo@shopnova.example",
+      "customerPhone": "+1 415 555 0142",
+      "deliveryAddress": "742 Evergreen Terrace, Apt 4B",
+      "city": "San Francisco",
+      "postalCode": "94107",
+      "items": [
+        {
+          "productId": "prod-co-01",
+          "productName": "Aether Luminosity Vitamin C Serum",
+          "brand": "Aether Botanicals",
+          "unitPrice": 66.3,
+          "quantity": 1,
+          "selectedSize": "30ml",
+          "selectedColor": "Amber Glass",
+          "imageUrl": "/src/assets/images/cat_cosmetics_studio_1796131966340.jpg"
+        },
+        {
+          "productId": "prod-co-02",
+          "productName": "Ceramide Barrier Cloud Moisturizer",
+          "brand": "Aether Botanicals",
+          "unitPrice": 64,
+          "quantity": 1,
+          "selectedSize": "50ml",
+          "selectedColor": "Matte Ceramic",
+          "imageUrl": "/src/assets/images/cat_cosmetics_studio_1796131966340.jpg"
+        }
+      ],
+      "subtotal": 130.3,
+      "shippingFee": 0,
+      "discountAmount": 19.55,
+      "couponCode": "NOVA15",
+      "total": 110.75,
+      "paymentMethod": "gateway_pending",
+      "paymentStatus": "pending_integration",
+      "status": "Processing",
+      "isDemo": true,
+      "createdAt": "2026-11-26T09:45:00.000Z"
+    },
+    {
+      "id": "ord-demo-1004",
+      "orderNumber": "SN-1044",
+      "userId": "cust-demo-3",
+      "customerName": "Sofia Alvarez",
+      "customerEmail": "sofia.demo@shopnova.example",
+      "customerPhone": "+1 305 555 0175",
+      "deliveryAddress": "450 Brickell Avenue, Suite 904",
+      "city": "Miami",
+      "postalCode": "33131",
+      "items": [
+        {
+          "productId": "prod-ac-02",
+          "productName": "Structured Calfskin Crossbody Bag",
+          "brand": "Valen Goods",
+          "unitPrice": 265,
+          "quantity": 1,
+          "selectedColor": "Deep Aubergine",
+          "imageUrl": "/src/assets/images/cat_accessories_studio_1796131966354.jpg"
+        }
+      ],
+      "subtotal": 265,
+      "shippingFee": 0,
+      "discountAmount": 0,
+      "total": 265,
+      "paymentMethod": "cod",
+      "paymentStatus": "pending",
+      "status": "Pending",
+      "isDemo": true,
+      "createdAt": "2026-11-29T16:05:00.000Z"
+    }
+  ],
+  "newsletterEmails": [],
+  "contactSubmissions": [],
+  "adminCredentialHash": null
+}

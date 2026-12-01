@@ -1,0 +1,6 @@
+{
+  "name": "ShopNova",
+  "description": "ShopNova — Modern curated e-commerce storefront for clothing, cosmetics, accessories, and electronics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
